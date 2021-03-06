@@ -2,6 +2,7 @@ This page explains how wheels are built for *ManimPango* so that it works on maj
 Wheel build mechanism uses [cibuildwheel](https://cibuildwheel.readthedocs.io/), and build on the *infrastructure* provided _graciously_ by Github Action.
 
 ## GNU/Linux
+**Outdated, wheels are removed now.** See https://github.com/ManimCommunity/ManimPango/issues/27
 
 Wheels for Linux are built after every commit, using Github Actions on [`manylinux2014`](quay.io/pypa/manylinux2014_x86_64)(shouldn't it be manylinux2010?) docker image, for both the arch's `x86_64` as well as `i686`. System libraries aren't used, instead, Pango and its dependencies are compiled from source using Autotools, [Meson](https://meson.build) and [Ninja](https://ninja-build.org/). See [this file](https://github.com/ManimCommunity/ManimPango/blob/main/packing/build_pango.sh) for more info. 
 
